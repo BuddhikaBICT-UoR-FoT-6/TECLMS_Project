@@ -1,0 +1,27 @@
+# NetBeans build artifacts
+build/
+dist/
+nbdist/
+nbproject/private/
+
+# NetBeans build artifacts (nested projects)
+**/build/
+**/dist/
+**/nbdist/
+**/nbproject/private/
+
+# Compiled class files
+*.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Exclude extracted library source code (fixes filename too long error)
+**/mysql-connector-j-*/
+mysql-connector-j-8.3.0/
